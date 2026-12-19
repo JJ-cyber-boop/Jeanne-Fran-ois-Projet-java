@@ -1,0 +1,256 @@
+:root{
+  --base-color:  #D9D9D9;
+  --background-color: rgb(30, 30, 44);
+
+}
+
+.darkmode{
+  --base-color:  #180e0e;
+  --background-color: rgb(215, 215, 238);
+}
+
+
+*{
+  background-color: var(--base-color);
+}
+
+h5{
+  color: var(--background-color);
+}
+
+.header{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  margin: 10px;
+  background: var(--background-color) ;
+}
+.header h1{
+  margin: 0;
+  font-size: 100px;
+  color: var(--base-color);
+  background: var(--background-color);
+}
+
+.logo_mlb{
+  width: 250px;
+  height: auto;
+  border-radius: 4%;
+}
+
+.Acuna_JR_touching_base{
+  width: 260px;
+
+}
+
+.Regles {
+  width: 100%; 
+gap: 30px;
+display: flex;
+align-items: center;
+}
+
+h3{
+ font-size: 30px;
+ width: 850px;
+ padding-top: 10px;
+ padding-left: 10px;
+ margin: 5px;
+margin-right: 0px;
+ background-color: var(--background-color);
+ color: var(--base-color);
+}
+
+.Acuna_JR_touching_base{
+ margin: 9px;
+ height: 510px;
+ border-color: black;
+}
+
+ .Cartes_Joueurs{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;
+  margin-top: 50px;
+  background-color: var(--background-color);
+  padding: 17px;
+
+}
+
+
+.carte{
+  width:250px ;
+  background-color: var(--background-color);
+  border-radius: 15px;
+  overflow: hidden;
+  text-align: center;
+  color: white;
+}
+
+.carte img{
+  width: 100%;
+  height: 400px;
+}
+
+.carte img:hover{
+  transform: scale(1.2);
+}
+
+h4{
+  background: var(--background-color);
+  padding: 20px;
+  text-align: center;
+  font-size: 40px;
+  color: var(--base-color);
+}
+
+.Titre_SO h1{
+  text-align: center;
+  padding: 0px;
+  background-color: var(--background-color);
+  color: var(--base-color);
+  font-size: 50px;
+}
+
+.Shohei_stats{
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.pdpSO{
+ width: 50%;
+  margin-top: 50px;
+}
+
+.stats{
+  font-size: 25px;
+  width: 500px;
+  height: 450px;
+  }
+
+
+.youtube{
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.youtube iframe {
+  width : 1000px;
+  margin-left: -65px;
+  height : 450px; 
+  border: 10px;
+}
+
+.lobby{
+  text-align: center;
+font-size: 50px;
+color: var(--base-color);
+}
+
+.lobby a {
+    display: block;
+    width: 1868px;
+    background: var(--background-color);
+margin-top: 10px;
+color: var(--base-color);
+}
+
+#theme_switch{
+  height: 50px;
+  width: 50px;
+  padding: 0;
+  border-radius: 50%;
+  background-color:var(--background-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.navbar{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  background-color: var(--background-color);
+  color: var(--base-color);
+}
+
+.navbar{
+  min-height: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 24px;
+}
+
+.nav-menu{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 60px;
+}
+
+.nav-branding{
+  front-size: 2rem;
+}
+
+.nav-link{
+  transition: 0.7s ease;
+}
+
+.nav-link:hover{
+  color: var(--background-color);
+}
+
+.hamburger{
+  display: none;
+  cursor: pointer;
+}
+
+.bar{
+  display:block;
+  width: 25px;
+  height: 3px;
+  margin: 5px auto;
+  -webkit-transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
+  background-color: var(--background-color)
+}
+
+@media(max-width:768px){
+  .hamburger{
+    display: block;
+  }
+
+  .hamburger.active .bar:nth-child(2){
+    opacity: 0;
+  }
+    .hamburger.active .bar:nth-child(1){
+    transform: translateY(-8px) rotate(-45deg);
+  }
+
+  .nav-menu{
+    position:fixed;
+    left: -100%;
+    top: 70px;
+    gap: 0;
+    flex-direction: column;
+    background-color: var(--base-color);
+    width: 100%;
+    text-align: center;
+    transition: 0.3s;
+  }
+
+  .nav-item{
+    margin: 16px 0;
+  }
+
+  .nav-menu.active{
+    left: 0;
+  }
+}
+
+
+

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Combat de cartes</title>
+    <link rel="stylesheet" href="combat.css">
+    <script src="combat.js" defer></script>
+</head>
+<body>
+    <main>
+        <h1>Combat de cartes</h1>
+
+        <section class="battlefield" aria-label="Combat entre les cartes">
+            <article class="card" id="card-dragon">
+                <div class="card-image">OHTANI</div>
+                <h2>Ohtani</h2>
+                <div class="stats">
+                    <span>Vie : <strong id="dragon-hp">30</strong></span>
+                    <span>Attaque : 8</span>
+                </div>
+            </article>
+
+            <div class="versus">VS</div>
+
+            <article class="card" id="card-knight">
+                <div class="card-image">JUDGE</div>
+                <h2>Judge</h2>
+                <div class="stats">
+                    <span>Vie : <strong id="knight-hp">25</strong></span>
+                    <span>Attaque : 6</span>
+                </div>
+            </article>
+        </section>
+
+        <section class="controls" aria-live="polite">
+            <p id="battle-message">
+                Les deux cartes sont prêtes. Que le duel commence !
+            </p>
+
+            <button id="attack-button" type="button">Lancer le tour</button>
+            <button id="reset-button" type="button">Recommencer</button>
+
+            <ol id="combat-log" aria-label="Actions du combat"></ol>
+        </section>
+    </main>
+</body>
+</html>
